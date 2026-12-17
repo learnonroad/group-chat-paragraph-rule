@@ -7,7 +7,10 @@ entry.txt in the output directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "New rule: whoever sends the next 40-message paragraph has to host, cook, and apologize to everyone's mother."
+RULE = "New rule: whoever sends the next 40-message paragraph "
+PENALTY = "has to host, cook, and apologize to everyone's mother."
+
+ENTRY_TEXT = RULE + PENALTY
 
 
 def main() -> None:
